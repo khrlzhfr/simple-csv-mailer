@@ -1,6 +1,6 @@
 # khrlzhfr Simple CSV Mailer
 
-By [Khairil Zhafri](https://khrlzh.fr). Version 1.5.0. Requires WordPress 6.4+ and PHP 7.4+. Folder and text domain: `khrlzhfr-simple-csv-mailer`; main file `simple-csv-mailer.php`.
+By [Khairil Zhafri](https://khrlzh.fr). Version 1.5.1. Requires WordPress 6.4+ and PHP 7.4+. Folder and text domain: `khrlzhfr-simple-csv-mailer`; main file `simple-csv-mailer.php`.
 
 Send personalised emails to a CSV list using `wp_mail()`, from **Tools → Mailer**. Editors and administrators can use it.
 

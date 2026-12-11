@@ -2,9 +2,9 @@
 Contributors: khrlzhfr
 Tags: email, bulk email, csv, mail merge, wp_mail
 Requires at least: 6.4
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.5.0
+Stable tag: 1.5.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -84,6 +84,9 @@ Versions before 1.5.0 kept files in `wp-content/uploads/mailer/`. They are moved
 
 == Changelog ==
 
+= 1.5.1 =
+* Marked as tested with WordPress 7.2. No other changes.
+
 = 1.5.0 =
 * Import a list from a URL, including Google Sheets, Google Drive and Dropbox sharing links. The address is remembered for the next import.
 * Files now live in `uploads/khrlzhfr-simple-csv-mailer/` and every file name has a long random part. Existing lists, drafts and queued sends are moved across automatically.
@@ -107,6 +110,9 @@ Versions before 1.5.0 kept files in `wp-content/uploads/mailer/`. They are moved
 * All text can be translated.
 
 == Upgrade Notice ==
+
+= 1.5.1 =
+Marked as tested with WordPress 7.2.
 
 = 1.5.0 =
 Lists can be imported from a URL and a row can go to several addresses. Files and settings move to new names automatically the first time an administrator screen loads.
