@@ -205,12 +205,12 @@ final class KHRLSCM_Mailer {
 			rewind( $h );
 		}
 		while ( ( $r = fgetcsv( $h, 0, ',', '"', '\\' ) ) !== false ) { // phpcs:ignore WordPress.CodeAnalysis.AssignmentInCondition.FoundInWhileCondition
+			if ( [ null ] === $r ) {
+				continue; // Blank line.
+			}
 			if ( ! $headers ) {
 				$headers = $r;
 				continue;
-			}
-			if ( [ null ] === $r ) {
-				continue; // Blank line.
 			}
 			$rows[] = array_pad( $r, count( $headers ), '' );
 		}
